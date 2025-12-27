@@ -1,0 +1,82 @@
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg,#667eea,#764ba2);
+    color: white;
+    text-align: center;
+    margin: 0;
+    padding: 20px;
+}
+
+h1 {
+    margin-bottom: 30px;
+}
+
+/* Galeri */
+.galeri {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+    margin-bottom: 40px;
+}
+
+.galeri img {
+    width: 150px;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 10px;
+    transition: transform 0.3s;
+}
+
+.galeri img:hover {
+    transform: scale(1.1);
+}
+
+/* Şarkılar */
+.sarki-listesi {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+    margin-bottom: 30px;
+}
+
+.sarki {
+    background: rgba(0,0,0,0.4);
+    padding: 15px 20px;
+    border-radius: 15px;
+    transition: transform 0.3s;
+}
+
+.sarki:hover {
+    transform: translateY(-5px);
+}
+
+/* Kanal butonu */
+.kanal {
+    margin-top: 20px;
+}
+
+.kanal button {
+    background: #ff5e7e;
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.kanal button:hover {
+    background: #ff7e9e;
+}
+
+/* Buton genel */
+button {
+    cursor: pointer;
+}
+
+/* Mobil uyum */
+@media (max-width: 500px) {
+    .galeri img { width: 100px; height: 100px; }
+    .sarki { padding: 10px 15px; }
+}
